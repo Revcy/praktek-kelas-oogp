@@ -1,0 +1,14 @@
+Singleton Method Design Pattern
+
+Cirikhas
+
+Class yang dijadikan Singleton
+HARUS DIPASTIKAN HANYA ADA 1 di saat runtime
+
+1 GameManager  KALO ADA LEBIH, HANCURKAN YANG BARU
+
+
+Sentralisasi
+
+
+If klass objekt != 1 maka violation

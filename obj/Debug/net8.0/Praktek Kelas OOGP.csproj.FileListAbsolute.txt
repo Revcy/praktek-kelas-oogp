@@ -1,0 +1,28 @@
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\bin\Debug\net8.0\Praktek Kelas OOGP.exe
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\bin\Debug\net8.0\Praktek Kelas OOGP.deps.json
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\bin\Debug\net8.0\Praktek Kelas OOGP.runtimeconfig.json
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\bin\Debug\net8.0\Praktek Kelas OOGP.dll
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\bin\Debug\net8.0\Praktek Kelas OOGP.pdb
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.AssemblyInfoInputs.cache
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.AssemblyInfo.cs
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.csproj.CoreCompileInputs.cache
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.dll
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\refint\Praktek Kelas OOGP.dll
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.pdb
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.genruntimeconfig.cache
+C:\Users\reval\Desktop\OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\ref\Praktek Kelas OOGP.dll
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\bin\Debug\net8.0\Praktek Kelas OOGP.exe
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\bin\Debug\net8.0\Praktek Kelas OOGP.deps.json
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\bin\Debug\net8.0\Praktek Kelas OOGP.runtimeconfig.json
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\bin\Debug\net8.0\Praktek Kelas OOGP.dll
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\bin\Debug\net8.0\Praktek Kelas OOGP.pdb
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.AssemblyInfoInputs.cache
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.AssemblyInfo.cs
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.csproj.CoreCompileInputs.cache
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.dll
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\refint\Praktek Kelas OOGP.dll
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.pdb
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\Praktek Kelas OOGP.genruntimeconfig.cache
+C:\Users\01000011\Downloads\Praktek Kelas OOGP\Praktek Kelas OOGP\obj\Debug\net8.0\ref\Praktek Kelas OOGP.dll
